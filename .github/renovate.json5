@@ -6,7 +6,9 @@
     ':automergeBranch',
     ':automergeDigest',
   ],
-  dependencyDashboard: false,
+  dependencyDashboard: {
+    enabled: false,
+  },
   baseBranchPatterns: [
     'develop',
   ],
@@ -19,7 +21,7 @@
       matchPackageNames: [
         '/^org.jetbrains.kotlin/',
         '/^com.google.devtools.ksp/',
-        '/^androidx.compose.compiler/'
+        '/^androidx.compose.compiler/',
       ],
     },
   ],
