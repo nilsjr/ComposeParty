@@ -6,6 +6,7 @@
     ':automergeBranch',
     ':automergeDigest',
   ],
+  dependencyDashboard: false,
   baseBranchPatterns: [
     'develop',
   ],
